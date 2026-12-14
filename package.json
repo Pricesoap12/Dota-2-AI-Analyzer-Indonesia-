@@ -1,0 +1,80 @@
+{
+  "name": "aegis-ai-dota-analyzer",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "AegisAI - Desktop Dota 2 Replay & Hero AI Analyzer",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "concurrently -k \"vite\" \"wait-on http://localhost:5173 && electron .\"",
+    "dev:vite": "vite",
+    "build": "vite build",
+    "start": "npm run build && electron .",
+    "typecheck": "tsc --noEmit",
+    "test:parser": ".venv\\Scripts\\python.exe python/test_parser.py",
+    "build:parser": ".venv\\Scripts\\pyinstaller.exe --noconfirm --clean --onedir --console --name parse_replay --distpath dist-parser --workpath build/pyinstaller-work --specpath build --collect-data gem --collect-submodules gem --collect-submodules snappy --exclude-module tkinter --exclude-module matplotlib --exclude-module IPython --exclude-module pytest python/parse_replay.py",
+    "dist:win": "npm run typecheck && npm run build && npm run build:parser && electron-builder --win --x64"
+  },
+  "build": {
+    "appId": "com.aegisai.dota2analyzer",
+    "productName": "AegisAI Dota 2 Analyzer",
+    "directories": {
+      "output": "installer",
+      "buildResources": "build"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "build/icon.png",
+      "!build/pyinstaller-work/**"
+    ],
+    "extraResources": [
+      {
+        "from": "dist-parser/parse_replay",
+        "to": "parser",
+        "filter": [
+          "**/*"
+        ]
+      }
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico",
+      "signAndEditExecutable": false
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "AegisAI Dota 2 Analyzer",
+      "artifactName": "AegisAI-Setup-${version}.exe"
+    }
+  },
+  "dependencies": {
+    "lucide-react": "^1.8.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.2.2",
+    "@types/node": "^25.10.2",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.14",
+    "@vitejs/plugin-react": "^6.0.1",
+    "concurrently": "^9.2.1",
+    "electron": "^45.6.0",
+    "electron-builder": "^26.8.1",
+    "tailwindcss": "^4.2.2",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.1",
+    "wait-on": "^9.0.4"
+  }
+}

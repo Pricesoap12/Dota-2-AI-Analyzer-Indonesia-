@@ -1,0 +1,3310 @@
+([('VCRUNTIME140.dll',
+   'C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python315\\VCRUNTIME140.dll',
+   'BINARY'),
+  ('VCRUNTIME140_1.dll',
+   'C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python315\\VCRUNTIME140_1.dll',
+   'BINARY'),
+  ('_asyncio.pyd',
+   'C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python315\\DLLs\\_asyncio.pyd',
+   'EXTENSION'),
+  ('_bz2.pyd',
+   'C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python315\\DLLs\\_bz2.pyd',
+   'EXTENSION'),
+  ('_ctypes.pyd',
+   'C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python315\\DLLs\\_ctypes.pyd',
+   'EXTENSION'),
+  ('_decimal.pyd',
+   'C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python315\\DLLs\\_decimal.pyd',
+   'EXTENSION'),
+  ('_elementtree.pyd',
+   'C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python315\\DLLs\\_elementtree.pyd',
+   'EXTENSION'),
+  ('_hashlib.pyd',
+   'C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python315\\DLLs\\_hashlib.pyd',
+   'EXTENSION'),
+  ('_lzma.pyd',
+   'C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python315\\DLLs\\_lzma.pyd',
+   'EXTENSION'),
+  ('_multiprocessing.pyd',
+   'C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python315\\DLLs\\_multiprocessing.pyd',
+   'EXTENSION'),
+  ('_overlapped.pyd',
+   'C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python315\\DLLs\\_overlapped.pyd',
+   'EXTENSION'),
+  ('_queue.pyd',
+   'C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python315\\DLLs\\_queue.pyd',
+   'EXTENSION'),
+  ('_socket.pyd',
+   'C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python315\\DLLs\\_socket.pyd',
+   'EXTENSION'),
+  ('_sqlite3.pyd',
+   'C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python315\\DLLs\\_sqlite3.pyd',
+   'EXTENSION'),
+  ('_ssl.pyd',
+   'C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python315\\DLLs\\_ssl.pyd',
+   'EXTENSION'),
+  ('_uuid.pyd',
+   'C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python315\\DLLs\\_uuid.pyd',
+   'EXTENSION'),
+  ('_wmi.pyd',
+   'C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python315\\DLLs\\_wmi.pyd',
+   'EXTENSION'),
+  ('_zoneinfo.pyd',
+   'C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python315\\DLLs\\_zoneinfo.pyd',
+   'EXTENSION'),
+  ('_zstd.pyd',
+   'C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python315\\DLLs\\_zstd.pyd',
+   'EXTENSION'),
+  ('base_library.zip',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\build\\pyinstaller-work\\parse_replay\\base_library.zip',
+   'DATA'),
+  ('cramjam\\cramjam.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\cramjam\\cramjam.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('gem\\analysis\\README.md',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\analysis\\README.md',
+   'DATA'),
+  ('gem\\binary\\README.md',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\binary\\README.md',
+   'DATA'),
+  ('gem\\data\\abilities.json',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\data\\abilities.json',
+   'DATA'),
+  ('gem\\data\\ancients.json',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\data\\ancients.json',
+   'DATA'),
+  ('gem\\data\\camp_zones.json',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\data\\camp_zones.json',
+   'DATA'),
+  ('gem\\data\\heroes.json',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\data\\heroes.json',
+   'DATA'),
+  ('gem\\data\\items.json',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\data\\items.json',
+   'DATA'),
+  ('gem\\data\\leagues.json',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\data\\leagues.json',
+   'DATA'),
+  ('gem\\data\\map_constants.json',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\data\\map_constants.json',
+   'DATA'),
+  ('gem\\data\\permanent_buffs.json',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\data\\permanent_buffs.json',
+   'DATA'),
+  ('gem\\data\\xp_level.json',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\data\\xp_level.json',
+   'DATA'),
+  ('gem\\extractors\\README.md',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\extractors\\README.md',
+   'DATA'),
+  ('gem\\proto\\base_gcmessages_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\base_gcmessages_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\c_peer2peer_netmessages_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\c_peer2peer_netmessages_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\clientmessages_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\clientmessages_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\connectionless_netmessages_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\connectionless_netmessages_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\demo_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\demo_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\dota_broadcastmessages_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\dota_broadcastmessages_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\dota_client_enums_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\dota_client_enums_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\dota_clientmessages_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\dota_clientmessages_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\dota_commonmessages_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\dota_commonmessages_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\dota_fighting_game_p2p_messages_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\dota_fighting_game_p2p_messages_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\dota_gcmessages_client_bingo_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\dota_gcmessages_client_bingo_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\dota_gcmessages_client_candy_shop_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\dota_gcmessages_client_candy_shop_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\dota_gcmessages_client_chat_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\dota_gcmessages_client_chat_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\dota_gcmessages_client_coaching_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\dota_gcmessages_client_coaching_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\dota_gcmessages_client_craftworks_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\dota_gcmessages_client_craftworks_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\dota_gcmessages_client_fantasy_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\dota_gcmessages_client_fantasy_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\dota_gcmessages_client_guild_events_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\dota_gcmessages_client_guild_events_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\dota_gcmessages_client_guild_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\dota_gcmessages_client_guild_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\dota_gcmessages_client_match_management_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\dota_gcmessages_client_match_management_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\dota_gcmessages_client_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\dota_gcmessages_client_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\dota_gcmessages_client_showcase_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\dota_gcmessages_client_showcase_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\dota_gcmessages_client_team_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\dota_gcmessages_client_team_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\dota_gcmessages_client_tournament_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\dota_gcmessages_client_tournament_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\dota_gcmessages_client_watch_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\dota_gcmessages_client_watch_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\dota_gcmessages_common_battle_report_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\dota_gcmessages_common_battle_report_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\dota_gcmessages_common_bot_script_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\dota_gcmessages_common_bot_script_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\dota_gcmessages_common_craftworks_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\dota_gcmessages_common_craftworks_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\dota_gcmessages_common_fighting_game_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\dota_gcmessages_common_fighting_game_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\dota_gcmessages_common_item_battler_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\dota_gcmessages_common_item_battler_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\dota_gcmessages_common_league_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\dota_gcmessages_common_league_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\dota_gcmessages_common_lobby_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\dota_gcmessages_common_lobby_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\dota_gcmessages_common_match_management_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\dota_gcmessages_common_match_management_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\dota_gcmessages_common_monster_hunter_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\dota_gcmessages_common_monster_hunter_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\dota_gcmessages_common_overworld_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\dota_gcmessages_common_overworld_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\dota_gcmessages_common_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\dota_gcmessages_common_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\dota_gcmessages_common_survivors_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\dota_gcmessages_common_survivors_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\dota_gcmessages_msgid_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\dota_gcmessages_msgid_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\dota_gcmessages_server_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\dota_gcmessages_server_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\dota_gcmessages_webapi_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\dota_gcmessages_webapi_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\dota_hud_types_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\dota_hud_types_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\dota_match_metadata_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\dota_match_metadata_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\dota_modifiers_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\dota_modifiers_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\dota_scenariomessages_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\dota_scenariomessages_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\dota_shared_enums_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\dota_shared_enums_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\dota_usercmd_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\dota_usercmd_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\dota_usermessages_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\dota_usermessages_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\econ_gcmessages_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\econ_gcmessages_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\econ_shared_enums_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\econ_shared_enums_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\engine_gcmessages_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\engine_gcmessages_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\enums_clientserver_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\enums_clientserver_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\event_gcmessages_client_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\event_gcmessages_client_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\event_gcmessages_common_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\event_gcmessages_common_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\event_gcmessages_server_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\event_gcmessages_server_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\events_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\events_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\gameevents_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\gameevents_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\gcsdk_gcmessages_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\gcsdk_gcmessages_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\gcsystemmsgs_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\gcsystemmsgs_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\netmessages_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\netmessages_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\network_connection_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\network_connection_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\networkbasetypes_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\networkbasetypes_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\networksystem_protomessages_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\networksystem_protomessages_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\prediction_events_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\prediction_events_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\source2_steam_stats_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\source2_steam_stats_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\steamdatagram_messages_auth_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\steamdatagram_messages_auth_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\steamdatagram_messages_sdr_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\steamdatagram_messages_sdr_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\steammessages_base_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\steammessages_base_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\steammessages_cloud\\steamworkssdk_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\steammessages_cloud\\steamworkssdk_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\steammessages_gamenetworkingui_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\steammessages_gamenetworkingui_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\steammessages_helprequest\\steamworkssdk_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\steammessages_helprequest\\steamworkssdk_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\steammessages_int_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\steammessages_int_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\steammessages_oauth\\steamworkssdk_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\steammessages_oauth\\steamworkssdk_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\steammessages_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\steammessages_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\steammessages_player\\steamworkssdk_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\steammessages_player\\steamworkssdk_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\steammessages_publishedfile\\steamworkssdk_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\steammessages_publishedfile\\steamworkssdk_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\steammessages_steamlearn\\steamworkssdk_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\steammessages_steamlearn\\steamworkssdk_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\steammessages_unified_base\\steamworkssdk_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\steammessages_unified_base\\steamworkssdk_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\steamnetworkingsockets_messages_certs_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\steamnetworkingsockets_messages_certs_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\steamnetworkingsockets_messages_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\steamnetworkingsockets_messages_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\steamnetworkingsockets_messages_udp_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\steamnetworkingsockets_messages_udp_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\te_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\te_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\uifontfile_format_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\uifontfile_format_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\usercmd_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\usercmd_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\usermessages_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\usermessages_pb2.pyi',
+   'DATA'),
+  ('gem\\proto\\valveextensions_pb2.pyi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\proto\\valveextensions_pb2.pyi',
+   'DATA'),
+  ('gem\\py.typed',
+   'D:\\Projectt\\Dota Analyzer\\.venv\\Lib\\site-packages\\gem\\py.typed',
+   'DATA'),
+  ('gem\\replays\\README.md',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\replays\\README.md',
+   'DATA'),
+  ('gem\\schema\\README.md',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\schema\\README.md',
+   'DATA'),
+  ('gem\\state\\README.md',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem\\state\\README.md',
+   'DATA'),
+  ('gem_dota-0.15.0.dist-info\\INSTALLER',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem_dota-0.15.0.dist-info\\INSTALLER',
+   'DATA'),
+  ('gem_dota-0.15.0.dist-info\\METADATA',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem_dota-0.15.0.dist-info\\METADATA',
+   'DATA'),
+  ('gem_dota-0.15.0.dist-info\\RECORD',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem_dota-0.15.0.dist-info\\RECORD',
+   'DATA'),
+  ('gem_dota-0.15.0.dist-info\\REQUESTED',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem_dota-0.15.0.dist-info\\REQUESTED',
+   'DATA'),
+  ('gem_dota-0.15.0.dist-info\\WHEEL',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\gem_dota-0.15.0.dist-info\\WHEEL',
+   'DATA'),
+  ('google\\_upb\\_message.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\google\\_upb\\_message.pyd',
+   'EXTENSION'),
+  ('libcrypto-3.dll',
+   'C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python315\\DLLs\\libcrypto-3.dll',
+   'BINARY'),
+  ('libffi-8.dll',
+   'C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python315\\DLLs\\libffi-8.dll',
+   'BINARY'),
+  ('libssl-3.dll',
+   'C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python315\\DLLs\\libssl-3.dll',
+   'BINARY'),
+  ('numpy-2.5.5.dist-info\\DELVEWHEEL',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\numpy-2.5.5.dist-info\\DELVEWHEEL',
+   'DATA'),
+  ('numpy-2.5.5.dist-info\\INSTALLER',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\numpy-2.5.5.dist-info\\INSTALLER',
+   'DATA'),
+  ('numpy-2.5.5.dist-info\\METADATA',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\numpy-2.5.5.dist-info\\METADATA',
+   'DATA'),
+  ('numpy-2.5.5.dist-info\\RECORD',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\numpy-2.5.5.dist-info\\RECORD',
+   'DATA'),
+  ('numpy-2.5.5.dist-info\\REQUESTED',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\numpy-2.5.5.dist-info\\REQUESTED',
+   'DATA'),
+  ('numpy-2.5.5.dist-info\\WHEEL',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\numpy-2.5.5.dist-info\\WHEEL',
+   'DATA'),
+  ('numpy-2.5.5.dist-info\\entry_points.txt',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\numpy-2.5.5.dist-info\\entry_points.txt',
+   'DATA'),
+  ('numpy-2.5.5.dist-info\\licenses\\LICENSE.txt',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\numpy-2.5.5.dist-info\\licenses\\LICENSE.txt',
+   'DATA'),
+  ('numpy-2.5.5.dist-info\\licenses\\numpy\\_core\\include\\numpy\\libdivide\\LICENSE.txt',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\numpy-2.5.5.dist-info\\licenses\\numpy\\_core\\include\\numpy\\libdivide\\LICENSE.txt',
+   'DATA'),
+  ('numpy-2.5.5.dist-info\\licenses\\numpy\\_core\\src\\common\\pythoncapi-compat\\COPYING',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\numpy-2.5.5.dist-info\\licenses\\numpy\\_core\\src\\common\\pythoncapi-compat\\COPYING',
+   'DATA'),
+  ('numpy-2.5.5.dist-info\\licenses\\numpy\\_core\\src\\highway\\LICENSE',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\numpy-2.5.5.dist-info\\licenses\\numpy\\_core\\src\\highway\\LICENSE',
+   'DATA'),
+  ('numpy-2.5.5.dist-info\\licenses\\numpy\\_core\\src\\multiarray\\dragon4_LICENSE.txt',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\numpy-2.5.5.dist-info\\licenses\\numpy\\_core\\src\\multiarray\\dragon4_LICENSE.txt',
+   'DATA'),
+  ('numpy-2.5.5.dist-info\\licenses\\numpy\\_core\\src\\npysort\\x86-simd-sort\\LICENSE.md',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\numpy-2.5.5.dist-info\\licenses\\numpy\\_core\\src\\npysort\\x86-simd-sort\\LICENSE.md',
+   'DATA'),
+  ('numpy-2.5.5.dist-info\\licenses\\numpy\\_core\\src\\umath\\svml\\LICENSE',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\numpy-2.5.5.dist-info\\licenses\\numpy\\_core\\src\\umath\\svml\\LICENSE',
+   'DATA'),
+  ('numpy-2.5.5.dist-info\\licenses\\numpy\\fft\\pocketfft\\LICENSE.md',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\numpy-2.5.5.dist-info\\licenses\\numpy\\fft\\pocketfft\\LICENSE.md',
+   'DATA'),
+  ('numpy-2.5.5.dist-info\\licenses\\numpy\\linalg\\lapack_lite\\LICENSE.txt',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\numpy-2.5.5.dist-info\\licenses\\numpy\\linalg\\lapack_lite\\LICENSE.txt',
+   'DATA'),
+  ('numpy-2.5.5.dist-info\\licenses\\numpy\\ma\\LICENSE',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\numpy-2.5.5.dist-info\\licenses\\numpy\\ma\\LICENSE',
+   'DATA'),
+  ('numpy-2.5.5.dist-info\\licenses\\numpy\\random\\LICENSE.md',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\numpy-2.5.5.dist-info\\licenses\\numpy\\random\\LICENSE.md',
+   'DATA'),
+  ('numpy-2.5.5.dist-info\\licenses\\numpy\\random\\src\\distributions\\LICENSE.md',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\numpy-2.5.5.dist-info\\licenses\\numpy\\random\\src\\distributions\\LICENSE.md',
+   'DATA'),
+  ('numpy-2.5.5.dist-info\\licenses\\numpy\\random\\src\\mt19937\\LICENSE.md',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\numpy-2.5.5.dist-info\\licenses\\numpy\\random\\src\\mt19937\\LICENSE.md',
+   'DATA'),
+  ('numpy-2.5.5.dist-info\\licenses\\numpy\\random\\src\\pcg64\\LICENSE.md',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\numpy-2.5.5.dist-info\\licenses\\numpy\\random\\src\\pcg64\\LICENSE.md',
+   'DATA'),
+  ('numpy-2.5.5.dist-info\\licenses\\numpy\\random\\src\\philox\\LICENSE.md',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\numpy-2.5.5.dist-info\\licenses\\numpy\\random\\src\\philox\\LICENSE.md',
+   'DATA'),
+  ('numpy-2.5.5.dist-info\\licenses\\numpy\\random\\src\\sfc64\\LICENSE.md',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\numpy-2.5.5.dist-info\\licenses\\numpy\\random\\src\\sfc64\\LICENSE.md',
+   'DATA'),
+  ('numpy-2.5.5.dist-info\\licenses\\numpy\\random\\src\\splitmix64\\LICENSE.md',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\numpy-2.5.5.dist-info\\licenses\\numpy\\random\\src\\splitmix64\\LICENSE.md',
+   'DATA'),
+  ('numpy.libs\\libscipy_openblas64_-4e39871015dc1470c682dc512497ee22.dll',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-4e39871015dc1470c682dc512497ee22.dll',
+   'BINARY'),
+  ('numpy.libs\\msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\numpy.libs\\msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll',
+   'BINARY'),
+  ('numpy\\_core\\_multiarray_tests.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\numpy\\_core\\_multiarray_tests.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\_core\\_multiarray_umath.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\numpy\\_core\\_multiarray_umath.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\fft\\_pocketfft_umath.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\numpy\\fft\\_pocketfft_umath.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\linalg\\_umath_linalg.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\numpy\\linalg\\_umath_linalg.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\random\\_bounded_integers.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\numpy\\random\\_bounded_integers.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\random\\_common.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\numpy\\random\\_common.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\random\\_generator.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\numpy\\random\\_generator.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\random\\_mt19937.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\numpy\\random\\_mt19937.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\random\\_pcg64.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\numpy\\random\\_pcg64.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\random\\_philox.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\numpy\\random\\_philox.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\random\\_sfc64.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\numpy\\random\\_sfc64.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\random\\bit_generator.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\numpy\\random\\bit_generator.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\random\\mtrand.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\numpy\\random\\mtrand.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('pandas.libs\\msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas.libs\\msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll',
+   'BINARY'),
+  ('pandas\\_libs\\_cyutility.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\_libs\\_cyutility.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('pandas\\_libs\\_ujson.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\_libs\\_ujson.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('pandas\\_libs\\algos.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\_libs\\algos.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('pandas\\_libs\\arrays.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\_libs\\arrays.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('pandas\\_libs\\byteswap.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\_libs\\byteswap.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('pandas\\_libs\\groupby.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\_libs\\groupby.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('pandas\\_libs\\hashing.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\_libs\\hashing.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('pandas\\_libs\\hashtable.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\_libs\\hashtable.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('pandas\\_libs\\index.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\_libs\\index.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('pandas\\_libs\\indexing.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\_libs\\indexing.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('pandas\\_libs\\internals.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\_libs\\internals.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('pandas\\_libs\\interval.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\_libs\\interval.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('pandas\\_libs\\join.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\_libs\\join.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('pandas\\_libs\\lib.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\_libs\\lib.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('pandas\\_libs\\missing.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\_libs\\missing.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('pandas\\_libs\\ops.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\_libs\\ops.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('pandas\\_libs\\ops_dispatch.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\_libs\\ops_dispatch.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('pandas\\_libs\\pandas_datetime.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\_libs\\pandas_datetime.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('pandas\\_libs\\pandas_parser.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\_libs\\pandas_parser.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('pandas\\_libs\\parsers.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\_libs\\parsers.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('pandas\\_libs\\properties.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\_libs\\properties.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('pandas\\_libs\\reshape.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\_libs\\reshape.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('pandas\\_libs\\sas.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\_libs\\sas.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('pandas\\_libs\\sparse.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\_libs\\sparse.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('pandas\\_libs\\testing.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\_libs\\testing.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('pandas\\_libs\\tslib.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\_libs\\tslib.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('pandas\\_libs\\tslibs\\base.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\_libs\\tslibs\\base.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('pandas\\_libs\\tslibs\\ccalendar.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\_libs\\tslibs\\ccalendar.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('pandas\\_libs\\tslibs\\conversion.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\_libs\\tslibs\\conversion.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('pandas\\_libs\\tslibs\\dtypes.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\_libs\\tslibs\\dtypes.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('pandas\\_libs\\tslibs\\fields.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\_libs\\tslibs\\fields.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('pandas\\_libs\\tslibs\\nattype.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\_libs\\tslibs\\nattype.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('pandas\\_libs\\tslibs\\np_datetime.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\_libs\\tslibs\\np_datetime.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('pandas\\_libs\\tslibs\\offsets.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\_libs\\tslibs\\offsets.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('pandas\\_libs\\tslibs\\parsing.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\_libs\\tslibs\\parsing.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('pandas\\_libs\\tslibs\\period.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\_libs\\tslibs\\period.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('pandas\\_libs\\tslibs\\strptime.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\_libs\\tslibs\\strptime.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('pandas\\_libs\\tslibs\\timedeltas.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\_libs\\tslibs\\timedeltas.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('pandas\\_libs\\tslibs\\timestamps.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\_libs\\tslibs\\timestamps.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('pandas\\_libs\\tslibs\\timezones.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\_libs\\tslibs\\timezones.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('pandas\\_libs\\tslibs\\tzconversion.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\_libs\\tslibs\\tzconversion.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('pandas\\_libs\\tslibs\\vectorized.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\_libs\\tslibs\\vectorized.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('pandas\\_libs\\window\\aggregations.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\_libs\\window\\aggregations.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('pandas\\_libs\\window\\indexers.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\_libs\\window\\indexers.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('pandas\\_libs\\writers.cp315-win_amd64.pyd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\_libs\\writers.cp315-win_amd64.pyd',
+   'EXTENSION'),
+  ('pandas\\io\\formats\\templates\\html.tpl',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\templates\\html.tpl',
+   'DATA'),
+  ('pandas\\io\\formats\\templates\\html_style.tpl',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\templates\\html_style.tpl',
+   'DATA'),
+  ('pandas\\io\\formats\\templates\\html_table.tpl',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\templates\\html_table.tpl',
+   'DATA'),
+  ('pandas\\io\\formats\\templates\\latex.tpl',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\templates\\latex.tpl',
+   'DATA'),
+  ('pandas\\io\\formats\\templates\\latex_longtable.tpl',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\templates\\latex_longtable.tpl',
+   'DATA'),
+  ('pandas\\io\\formats\\templates\\latex_table.tpl',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\templates\\latex_table.tpl',
+   'DATA'),
+  ('pandas\\io\\formats\\templates\\string.tpl',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\templates\\string.tpl',
+   'DATA'),
+  ('pandas\\io\\formats\\templates\\typst.tpl',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\templates\\typst.tpl',
+   'DATA'),
+  ('parse_replay.exe',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\build\\pyinstaller-work\\parse_replay\\parse_replay.exe',
+   'EXECUTABLE'),
+  ('pyexpat.pyd',
+   'C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python315\\DLLs\\pyexpat.pyd',
+   'EXTENSION'),
+  ('python3.dll',
+   'C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python315\\python3.dll',
+   'BINARY'),
+  ('python315.dll',
+   'C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python315\\python315.dll',
+   'BINARY'),
+  ('select.pyd',
+   'C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python315\\DLLs\\select.pyd',
+   'EXTENSION'),
+  ('sqlite3.dll',
+   'C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python315\\DLLs\\sqlite3.dll',
+   'BINARY'),
+  ('tzdata\\zoneinfo\\Africa\\Abidjan',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Abidjan',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Accra',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Accra',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Addis_Ababa',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Addis_Ababa',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Algiers',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Algiers',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Asmara',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Asmara',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Asmera',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Asmera',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Bamako',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Bamako',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Bangui',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Bangui',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Banjul',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Banjul',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Bissau',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Bissau',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Blantyre',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Blantyre',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Brazzaville',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Brazzaville',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Bujumbura',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Bujumbura',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Cairo',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Cairo',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Casablanca',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Casablanca',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Ceuta',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Ceuta',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Conakry',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Conakry',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Dakar',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Dakar',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Dar_es_Salaam',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Dar_es_Salaam',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Djibouti',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Djibouti',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Douala',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Douala',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\El_Aaiun',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\El_Aaiun',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Freetown',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Freetown',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Gaborone',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Gaborone',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Harare',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Harare',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Johannesburg',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Johannesburg',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Juba',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Juba',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Kampala',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Kampala',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Khartoum',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Khartoum',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Kigali',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Kigali',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Kinshasa',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Kinshasa',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Lagos',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Lagos',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Libreville',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Libreville',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Lome',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Lome',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Luanda',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Luanda',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Lubumbashi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Lubumbashi',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Lusaka',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Lusaka',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Malabo',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Malabo',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Maputo',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Maputo',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Maseru',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Maseru',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Mbabane',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Mbabane',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Mogadishu',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Mogadishu',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Monrovia',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Monrovia',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Nairobi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Nairobi',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Ndjamena',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Ndjamena',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Niamey',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Niamey',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Nouakchott',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Nouakchott',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Ouagadougou',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Ouagadougou',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Porto-Novo',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Porto-Novo',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Sao_Tome',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Sao_Tome',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Timbuktu',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Timbuktu',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Tripoli',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Tripoli',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Tunis',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Tunis',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Africa\\Windhoek',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\Windhoek',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Adak',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Adak',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Anchorage',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Anchorage',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Anguilla',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Anguilla',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Antigua',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Antigua',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Araguaina',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Araguaina',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Argentina\\Buenos_Aires',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Argentina\\Buenos_Aires',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Argentina\\Catamarca',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Argentina\\Catamarca',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Argentina\\ComodRivadavia',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Argentina\\ComodRivadavia',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Argentina\\Cordoba',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Argentina\\Cordoba',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Argentina\\Jujuy',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Argentina\\Jujuy',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Argentina\\La_Rioja',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Argentina\\La_Rioja',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Argentina\\Mendoza',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Argentina\\Mendoza',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Argentina\\Rio_Gallegos',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Argentina\\Rio_Gallegos',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Argentina\\Salta',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Argentina\\Salta',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Argentina\\San_Juan',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Argentina\\San_Juan',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Argentina\\San_Luis',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Argentina\\San_Luis',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Argentina\\Tucuman',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Argentina\\Tucuman',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Argentina\\Ushuaia',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Argentina\\Ushuaia',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Aruba',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Aruba',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Asuncion',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Asuncion',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Atikokan',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Atikokan',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Atka',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Atka',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Bahia',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Bahia',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Bahia_Banderas',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Bahia_Banderas',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Barbados',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Barbados',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Belem',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Belem',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Belize',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Belize',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Blanc-Sablon',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Blanc-Sablon',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Boa_Vista',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Boa_Vista',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Bogota',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Bogota',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Boise',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Boise',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Buenos_Aires',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Buenos_Aires',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Cambridge_Bay',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Cambridge_Bay',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Campo_Grande',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Campo_Grande',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Cancun',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Cancun',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Caracas',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Caracas',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Catamarca',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Catamarca',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Cayenne',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Cayenne',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Cayman',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Cayman',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Chicago',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Chicago',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Chihuahua',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Chihuahua',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Ciudad_Juarez',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Ciudad_Juarez',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Coral_Harbour',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Coral_Harbour',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Cordoba',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Cordoba',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Costa_Rica',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Costa_Rica',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Coyhaique',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Coyhaique',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Creston',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Creston',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Cuiaba',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Cuiaba',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Curacao',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Curacao',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Danmarkshavn',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Danmarkshavn',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Dawson',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Dawson',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Dawson_Creek',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Dawson_Creek',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Denver',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Denver',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Detroit',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Detroit',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Dominica',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Dominica',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Edmonton',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Edmonton',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Eirunepe',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Eirunepe',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\El_Salvador',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\El_Salvador',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Ensenada',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Ensenada',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Fort_Nelson',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Fort_Nelson',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Fort_Wayne',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Fort_Wayne',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Fortaleza',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Fortaleza',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Glace_Bay',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Glace_Bay',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Godthab',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Godthab',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Goose_Bay',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Goose_Bay',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Grand_Turk',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Grand_Turk',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Grenada',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Grenada',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Guadeloupe',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Guadeloupe',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Guatemala',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Guatemala',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Guayaquil',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Guayaquil',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Guyana',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Guyana',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Halifax',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Halifax',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Havana',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Havana',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Hermosillo',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Hermosillo',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Indiana\\Indianapolis',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Indiana\\Indianapolis',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Indiana\\Knox',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Indiana\\Knox',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Indiana\\Marengo',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Indiana\\Marengo',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Indiana\\Petersburg',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Indiana\\Petersburg',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Indiana\\Tell_City',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Indiana\\Tell_City',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Indiana\\Vevay',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Indiana\\Vevay',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Indiana\\Vincennes',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Indiana\\Vincennes',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Indiana\\Winamac',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Indiana\\Winamac',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Indianapolis',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Indianapolis',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Inuvik',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Inuvik',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Iqaluit',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Iqaluit',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Jamaica',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Jamaica',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Jujuy',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Jujuy',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Juneau',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Juneau',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Kentucky\\Louisville',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Kentucky\\Louisville',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Kentucky\\Monticello',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Kentucky\\Monticello',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Knox_IN',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Knox_IN',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Kralendijk',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Kralendijk',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\La_Paz',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\La_Paz',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Lima',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Lima',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Los_Angeles',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Los_Angeles',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Louisville',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Louisville',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Lower_Princes',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Lower_Princes',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Maceio',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Maceio',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Managua',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Managua',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Manaus',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Manaus',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Marigot',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Marigot',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Martinique',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Martinique',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Matamoros',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Matamoros',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Mazatlan',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Mazatlan',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Mendoza',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Mendoza',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Menominee',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Menominee',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Merida',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Merida',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Metlakatla',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Metlakatla',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Mexico_City',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Mexico_City',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Miquelon',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Miquelon',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Moncton',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Moncton',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Monterrey',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Monterrey',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Montevideo',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Montevideo',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Montreal',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Montreal',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Montserrat',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Montserrat',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Nassau',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Nassau',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\New_York',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\New_York',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Nipigon',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Nipigon',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Nome',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Nome',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Noronha',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Noronha',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\North_Dakota\\Beulah',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\North_Dakota\\Beulah',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\North_Dakota\\Center',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\North_Dakota\\Center',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\North_Dakota\\New_Salem',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\North_Dakota\\New_Salem',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Nuuk',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Nuuk',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Ojinaga',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Ojinaga',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Panama',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Panama',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Pangnirtung',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Pangnirtung',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Paramaribo',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Paramaribo',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Phoenix',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Phoenix',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Port-au-Prince',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Port-au-Prince',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Port_of_Spain',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Port_of_Spain',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Porto_Acre',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Porto_Acre',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Porto_Velho',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Porto_Velho',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Puerto_Rico',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Puerto_Rico',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Punta_Arenas',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Punta_Arenas',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Rainy_River',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Rainy_River',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Rankin_Inlet',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Rankin_Inlet',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Recife',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Recife',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Regina',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Regina',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Resolute',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Resolute',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Rio_Branco',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Rio_Branco',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Rosario',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Rosario',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Santa_Isabel',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Santa_Isabel',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Santarem',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Santarem',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Santiago',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Santiago',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Santo_Domingo',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Santo_Domingo',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Sao_Paulo',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Sao_Paulo',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Scoresbysund',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Scoresbysund',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Shiprock',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Shiprock',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Sitka',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Sitka',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\St_Barthelemy',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\St_Barthelemy',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\St_Johns',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\St_Johns',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\St_Kitts',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\St_Kitts',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\St_Lucia',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\St_Lucia',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\St_Thomas',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\St_Thomas',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\St_Vincent',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\St_Vincent',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Swift_Current',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Swift_Current',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Tegucigalpa',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Tegucigalpa',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Thule',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Thule',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Thunder_Bay',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Thunder_Bay',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Tijuana',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Tijuana',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Toronto',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Toronto',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Tortola',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Tortola',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Vancouver',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Vancouver',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Virgin',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Virgin',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Whitehorse',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Whitehorse',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Winnipeg',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Winnipeg',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Yakutat',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Yakutat',
+   'DATA'),
+  ('tzdata\\zoneinfo\\America\\Yellowknife',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Yellowknife',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Antarctica\\Casey',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Antarctica\\Casey',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Antarctica\\Davis',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Antarctica\\Davis',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Antarctica\\DumontDUrville',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Antarctica\\DumontDUrville',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Antarctica\\Macquarie',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Antarctica\\Macquarie',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Antarctica\\Mawson',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Antarctica\\Mawson',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Antarctica\\McMurdo',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Antarctica\\McMurdo',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Antarctica\\Palmer',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Antarctica\\Palmer',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Antarctica\\Rothera',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Antarctica\\Rothera',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Antarctica\\South_Pole',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Antarctica\\South_Pole',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Antarctica\\Syowa',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Antarctica\\Syowa',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Antarctica\\Troll',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Antarctica\\Troll',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Antarctica\\Vostok',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Antarctica\\Vostok',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Arctic\\Longyearbyen',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Arctic\\Longyearbyen',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Aden',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Aden',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Almaty',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Almaty',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Amman',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Amman',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Anadyr',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Anadyr',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Aqtau',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Aqtau',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Aqtobe',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Aqtobe',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Ashgabat',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Ashgabat',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Ashkhabad',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Ashkhabad',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Atyrau',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Atyrau',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Baghdad',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Baghdad',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Bahrain',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Bahrain',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Baku',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Baku',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Bangkok',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Bangkok',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Barnaul',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Barnaul',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Beirut',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Beirut',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Bishkek',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Bishkek',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Brunei',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Brunei',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Calcutta',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Calcutta',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Chita',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Chita',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Choibalsan',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Choibalsan',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Chongqing',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Chongqing',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Chungking',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Chungking',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Colombo',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Colombo',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Dacca',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Dacca',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Damascus',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Damascus',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Dhaka',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Dhaka',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Dili',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Dili',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Dubai',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Dubai',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Dushanbe',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Dushanbe',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Famagusta',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Famagusta',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Gaza',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Gaza',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Harbin',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Harbin',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Hebron',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Hebron',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Ho_Chi_Minh',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Ho_Chi_Minh',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Hong_Kong',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Hong_Kong',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Hovd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Hovd',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Irkutsk',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Irkutsk',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Istanbul',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Istanbul',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Jakarta',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Jakarta',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Jayapura',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Jayapura',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Jerusalem',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Jerusalem',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Kabul',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Kabul',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Kamchatka',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Kamchatka',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Karachi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Karachi',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Kashgar',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Kashgar',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Kathmandu',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Kathmandu',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Katmandu',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Katmandu',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Khandyga',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Khandyga',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Kolkata',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Kolkata',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Krasnoyarsk',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Krasnoyarsk',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Kuala_Lumpur',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Kuala_Lumpur',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Kuching',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Kuching',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Kuwait',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Kuwait',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Macao',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Macao',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Macau',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Macau',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Magadan',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Magadan',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Makassar',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Makassar',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Manila',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Manila',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Muscat',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Muscat',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Nicosia',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Nicosia',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Novokuznetsk',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Novokuznetsk',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Novosibirsk',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Novosibirsk',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Omsk',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Omsk',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Oral',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Oral',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Phnom_Penh',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Phnom_Penh',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Pontianak',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Pontianak',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Pyongyang',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Pyongyang',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Qatar',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Qatar',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Qostanay',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Qostanay',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Qyzylorda',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Qyzylorda',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Rangoon',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Rangoon',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Riyadh',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Riyadh',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Saigon',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Saigon',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Sakhalin',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Sakhalin',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Samarkand',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Samarkand',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Seoul',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Seoul',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Shanghai',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Shanghai',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Singapore',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Singapore',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Srednekolymsk',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Srednekolymsk',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Taipei',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Taipei',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Tashkent',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Tashkent',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Tbilisi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Tbilisi',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Tehran',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Tehran',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Tel_Aviv',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Tel_Aviv',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Thimbu',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Thimbu',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Thimphu',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Thimphu',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Tokyo',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Tokyo',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Tomsk',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Tomsk',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Ujung_Pandang',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Ujung_Pandang',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Ulaanbaatar',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Ulaanbaatar',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Ulan_Bator',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Ulan_Bator',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Urumqi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Urumqi',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Ust-Nera',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Ust-Nera',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Vientiane',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Vientiane',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Vladivostok',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Vladivostok',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Yakutsk',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Yakutsk',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Yangon',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Yangon',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Yekaterinburg',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Yekaterinburg',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Asia\\Yerevan',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\Yerevan',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Atlantic\\Azores',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Atlantic\\Azores',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Atlantic\\Bermuda',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Atlantic\\Bermuda',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Atlantic\\Canary',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Atlantic\\Canary',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Atlantic\\Cape_Verde',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Atlantic\\Cape_Verde',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Atlantic\\Faeroe',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Atlantic\\Faeroe',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Atlantic\\Faroe',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Atlantic\\Faroe',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Atlantic\\Jan_Mayen',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Atlantic\\Jan_Mayen',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Atlantic\\Madeira',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Atlantic\\Madeira',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Atlantic\\Reykjavik',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Atlantic\\Reykjavik',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Atlantic\\South_Georgia',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Atlantic\\South_Georgia',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Atlantic\\St_Helena',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Atlantic\\St_Helena',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Atlantic\\Stanley',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Atlantic\\Stanley',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Australia\\ACT',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Australia\\ACT',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Australia\\Adelaide',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Australia\\Adelaide',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Australia\\Brisbane',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Australia\\Brisbane',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Australia\\Broken_Hill',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Australia\\Broken_Hill',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Australia\\Canberra',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Australia\\Canberra',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Australia\\Currie',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Australia\\Currie',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Australia\\Darwin',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Australia\\Darwin',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Australia\\Eucla',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Australia\\Eucla',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Australia\\Hobart',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Australia\\Hobart',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Australia\\LHI',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Australia\\LHI',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Australia\\Lindeman',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Australia\\Lindeman',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Australia\\Lord_Howe',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Australia\\Lord_Howe',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Australia\\Melbourne',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Australia\\Melbourne',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Australia\\NSW',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Australia\\NSW',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Australia\\North',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Australia\\North',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Australia\\Perth',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Australia\\Perth',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Australia\\Queensland',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Australia\\Queensland',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Australia\\South',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Australia\\South',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Australia\\Sydney',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Australia\\Sydney',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Australia\\Tasmania',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Australia\\Tasmania',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Australia\\Victoria',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Australia\\Victoria',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Australia\\West',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Australia\\West',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Australia\\Yancowinna',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Australia\\Yancowinna',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Brazil\\Acre',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Brazil\\Acre',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Brazil\\DeNoronha',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Brazil\\DeNoronha',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Brazil\\East',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Brazil\\East',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Brazil\\West',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Brazil\\West',
+   'DATA'),
+  ('tzdata\\zoneinfo\\CET',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\CET',
+   'DATA'),
+  ('tzdata\\zoneinfo\\CST6CDT',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\CST6CDT',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Canada\\Atlantic',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Canada\\Atlantic',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Canada\\Central',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Canada\\Central',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Canada\\Eastern',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Canada\\Eastern',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Canada\\Mountain',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Canada\\Mountain',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Canada\\Newfoundland',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Canada\\Newfoundland',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Canada\\Pacific',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Canada\\Pacific',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Canada\\Saskatchewan',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Canada\\Saskatchewan',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Canada\\Yukon',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Canada\\Yukon',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Chile\\Continental',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Chile\\Continental',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Chile\\EasterIsland',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Chile\\EasterIsland',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Cuba',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Cuba',
+   'DATA'),
+  ('tzdata\\zoneinfo\\EET',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\EET',
+   'DATA'),
+  ('tzdata\\zoneinfo\\EST',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\EST',
+   'DATA'),
+  ('tzdata\\zoneinfo\\EST5EDT',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\EST5EDT',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Egypt',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Egypt',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Eire',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Eire',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Etc\\GMT',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Etc\\GMT',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Etc\\GMT+0',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Etc\\GMT+0',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Etc\\GMT+1',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Etc\\GMT+1',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Etc\\GMT+10',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Etc\\GMT+10',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Etc\\GMT+11',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Etc\\GMT+11',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Etc\\GMT+12',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Etc\\GMT+12',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Etc\\GMT+2',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Etc\\GMT+2',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Etc\\GMT+3',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Etc\\GMT+3',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Etc\\GMT+4',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Etc\\GMT+4',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Etc\\GMT+5',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Etc\\GMT+5',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Etc\\GMT+6',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Etc\\GMT+6',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Etc\\GMT+7',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Etc\\GMT+7',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Etc\\GMT+8',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Etc\\GMT+8',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Etc\\GMT+9',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Etc\\GMT+9',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Etc\\GMT-0',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Etc\\GMT-0',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Etc\\GMT-1',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Etc\\GMT-1',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Etc\\GMT-10',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Etc\\GMT-10',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Etc\\GMT-11',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Etc\\GMT-11',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Etc\\GMT-12',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Etc\\GMT-12',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Etc\\GMT-13',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Etc\\GMT-13',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Etc\\GMT-14',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Etc\\GMT-14',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Etc\\GMT-2',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Etc\\GMT-2',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Etc\\GMT-3',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Etc\\GMT-3',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Etc\\GMT-4',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Etc\\GMT-4',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Etc\\GMT-5',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Etc\\GMT-5',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Etc\\GMT-6',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Etc\\GMT-6',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Etc\\GMT-7',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Etc\\GMT-7',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Etc\\GMT-8',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Etc\\GMT-8',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Etc\\GMT-9',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Etc\\GMT-9',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Etc\\GMT0',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Etc\\GMT0',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Etc\\Greenwich',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Etc\\Greenwich',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Etc\\UCT',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Etc\\UCT',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Etc\\UTC',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Etc\\UTC',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Etc\\Universal',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Etc\\Universal',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Etc\\Zulu',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Etc\\Zulu',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Amsterdam',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Amsterdam',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Andorra',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Andorra',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Astrakhan',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Astrakhan',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Athens',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Athens',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Belfast',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Belfast',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Belgrade',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Belgrade',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Berlin',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Berlin',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Bratislava',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Bratislava',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Brussels',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Brussels',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Bucharest',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Bucharest',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Budapest',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Budapest',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Busingen',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Busingen',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Chisinau',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Chisinau',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Copenhagen',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Copenhagen',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Dublin',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Dublin',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Gibraltar',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Gibraltar',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Guernsey',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Guernsey',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Helsinki',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Helsinki',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Isle_of_Man',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Isle_of_Man',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Istanbul',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Istanbul',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Jersey',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Jersey',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Kaliningrad',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Kaliningrad',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Kiev',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Kiev',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Kirov',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Kirov',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Kyiv',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Kyiv',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Lisbon',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Lisbon',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Ljubljana',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Ljubljana',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\London',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\London',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Luxembourg',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Luxembourg',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Madrid',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Madrid',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Malta',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Malta',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Mariehamn',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Mariehamn',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Minsk',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Minsk',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Monaco',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Monaco',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Moscow',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Moscow',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Nicosia',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Nicosia',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Oslo',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Oslo',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Paris',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Paris',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Podgorica',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Podgorica',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Prague',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Prague',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Riga',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Riga',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Rome',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Rome',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Samara',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Samara',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\San_Marino',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\San_Marino',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Sarajevo',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Sarajevo',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Saratov',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Saratov',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Simferopol',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Simferopol',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Skopje',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Skopje',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Sofia',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Sofia',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Stockholm',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Stockholm',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Tallinn',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Tallinn',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Tirane',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Tirane',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Tiraspol',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Tiraspol',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Ulyanovsk',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Ulyanovsk',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Uzhgorod',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Uzhgorod',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Vaduz',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Vaduz',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Vatican',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Vatican',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Vienna',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Vienna',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Vilnius',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Vilnius',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Volgograd',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Volgograd',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Warsaw',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Warsaw',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Zagreb',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Zagreb',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Zaporozhye',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Zaporozhye',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Europe\\Zurich',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\Zurich',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Factory',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Factory',
+   'DATA'),
+  ('tzdata\\zoneinfo\\GB',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\GB',
+   'DATA'),
+  ('tzdata\\zoneinfo\\GB-Eire',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\GB-Eire',
+   'DATA'),
+  ('tzdata\\zoneinfo\\GMT',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\GMT',
+   'DATA'),
+  ('tzdata\\zoneinfo\\GMT+0',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\GMT+0',
+   'DATA'),
+  ('tzdata\\zoneinfo\\GMT-0',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\GMT-0',
+   'DATA'),
+  ('tzdata\\zoneinfo\\GMT0',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\GMT0',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Greenwich',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Greenwich',
+   'DATA'),
+  ('tzdata\\zoneinfo\\HST',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\HST',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Hongkong',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Hongkong',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Iceland',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Iceland',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Indian\\Antananarivo',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Indian\\Antananarivo',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Indian\\Chagos',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Indian\\Chagos',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Indian\\Christmas',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Indian\\Christmas',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Indian\\Cocos',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Indian\\Cocos',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Indian\\Comoro',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Indian\\Comoro',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Indian\\Kerguelen',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Indian\\Kerguelen',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Indian\\Mahe',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Indian\\Mahe',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Indian\\Maldives',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Indian\\Maldives',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Indian\\Mauritius',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Indian\\Mauritius',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Indian\\Mayotte',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Indian\\Mayotte',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Indian\\Reunion',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Indian\\Reunion',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Iran',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Iran',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Israel',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Israel',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Jamaica',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Jamaica',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Japan',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Japan',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Kwajalein',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Kwajalein',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Libya',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Libya',
+   'DATA'),
+  ('tzdata\\zoneinfo\\MET',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\MET',
+   'DATA'),
+  ('tzdata\\zoneinfo\\MST',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\MST',
+   'DATA'),
+  ('tzdata\\zoneinfo\\MST7MDT',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\MST7MDT',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Mexico\\BajaNorte',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Mexico\\BajaNorte',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Mexico\\BajaSur',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Mexico\\BajaSur',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Mexico\\General',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Mexico\\General',
+   'DATA'),
+  ('tzdata\\zoneinfo\\NZ',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\NZ',
+   'DATA'),
+  ('tzdata\\zoneinfo\\NZ-CHAT',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\NZ-CHAT',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Navajo',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Navajo',
+   'DATA'),
+  ('tzdata\\zoneinfo\\PRC',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\PRC',
+   'DATA'),
+  ('tzdata\\zoneinfo\\PST8PDT',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\PST8PDT',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Pacific\\Apia',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Pacific\\Apia',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Pacific\\Auckland',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Pacific\\Auckland',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Pacific\\Bougainville',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Pacific\\Bougainville',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Pacific\\Chatham',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Pacific\\Chatham',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Pacific\\Chuuk',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Pacific\\Chuuk',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Pacific\\Easter',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Pacific\\Easter',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Pacific\\Efate',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Pacific\\Efate',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Pacific\\Enderbury',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Pacific\\Enderbury',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Pacific\\Fakaofo',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Pacific\\Fakaofo',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Pacific\\Fiji',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Pacific\\Fiji',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Pacific\\Funafuti',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Pacific\\Funafuti',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Pacific\\Galapagos',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Pacific\\Galapagos',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Pacific\\Gambier',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Pacific\\Gambier',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Pacific\\Guadalcanal',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Pacific\\Guadalcanal',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Pacific\\Guam',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Pacific\\Guam',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Pacific\\Honolulu',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Pacific\\Honolulu',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Pacific\\Johnston',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Pacific\\Johnston',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Pacific\\Kanton',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Pacific\\Kanton',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Pacific\\Kiritimati',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Pacific\\Kiritimati',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Pacific\\Kosrae',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Pacific\\Kosrae',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Pacific\\Kwajalein',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Pacific\\Kwajalein',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Pacific\\Majuro',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Pacific\\Majuro',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Pacific\\Marquesas',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Pacific\\Marquesas',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Pacific\\Midway',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Pacific\\Midway',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Pacific\\Nauru',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Pacific\\Nauru',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Pacific\\Niue',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Pacific\\Niue',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Pacific\\Norfolk',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Pacific\\Norfolk',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Pacific\\Noumea',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Pacific\\Noumea',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Pacific\\Pago_Pago',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Pacific\\Pago_Pago',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Pacific\\Palau',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Pacific\\Palau',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Pacific\\Pitcairn',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Pacific\\Pitcairn',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Pacific\\Pohnpei',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Pacific\\Pohnpei',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Pacific\\Ponape',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Pacific\\Ponape',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Pacific\\Port_Moresby',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Pacific\\Port_Moresby',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Pacific\\Rarotonga',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Pacific\\Rarotonga',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Pacific\\Saipan',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Pacific\\Saipan',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Pacific\\Samoa',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Pacific\\Samoa',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Pacific\\Tahiti',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Pacific\\Tahiti',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Pacific\\Tarawa',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Pacific\\Tarawa',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Pacific\\Tongatapu',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Pacific\\Tongatapu',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Pacific\\Truk',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Pacific\\Truk',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Pacific\\Wake',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Pacific\\Wake',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Pacific\\Wallis',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Pacific\\Wallis',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Pacific\\Yap',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Pacific\\Yap',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Poland',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Poland',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Portugal',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Portugal',
+   'DATA'),
+  ('tzdata\\zoneinfo\\ROC',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\ROC',
+   'DATA'),
+  ('tzdata\\zoneinfo\\ROK',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\ROK',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Singapore',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Singapore',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Turkey',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Turkey',
+   'DATA'),
+  ('tzdata\\zoneinfo\\UCT',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\UCT',
+   'DATA'),
+  ('tzdata\\zoneinfo\\US\\Alaska',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\US\\Alaska',
+   'DATA'),
+  ('tzdata\\zoneinfo\\US\\Aleutian',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\US\\Aleutian',
+   'DATA'),
+  ('tzdata\\zoneinfo\\US\\Arizona',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\US\\Arizona',
+   'DATA'),
+  ('tzdata\\zoneinfo\\US\\Central',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\US\\Central',
+   'DATA'),
+  ('tzdata\\zoneinfo\\US\\East-Indiana',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\US\\East-Indiana',
+   'DATA'),
+  ('tzdata\\zoneinfo\\US\\Eastern',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\US\\Eastern',
+   'DATA'),
+  ('tzdata\\zoneinfo\\US\\Hawaii',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\US\\Hawaii',
+   'DATA'),
+  ('tzdata\\zoneinfo\\US\\Indiana-Starke',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\US\\Indiana-Starke',
+   'DATA'),
+  ('tzdata\\zoneinfo\\US\\Michigan',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\US\\Michigan',
+   'DATA'),
+  ('tzdata\\zoneinfo\\US\\Mountain',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\US\\Mountain',
+   'DATA'),
+  ('tzdata\\zoneinfo\\US\\Pacific',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\US\\Pacific',
+   'DATA'),
+  ('tzdata\\zoneinfo\\US\\Samoa',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\US\\Samoa',
+   'DATA'),
+  ('tzdata\\zoneinfo\\UTC',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\UTC',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Universal',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Universal',
+   'DATA'),
+  ('tzdata\\zoneinfo\\W-SU',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\W-SU',
+   'DATA'),
+  ('tzdata\\zoneinfo\\WET',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\WET',
+   'DATA'),
+  ('tzdata\\zoneinfo\\Zulu',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\Zulu',
+   'DATA'),
+  ('tzdata\\zoneinfo\\iso3166.tab',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\iso3166.tab',
+   'DATA'),
+  ('tzdata\\zoneinfo\\leapseconds',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\leapseconds',
+   'DATA'),
+  ('tzdata\\zoneinfo\\tzdata.zi',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\tzdata.zi',
+   'DATA'),
+  ('tzdata\\zoneinfo\\zone.tab',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\zone.tab',
+   'DATA'),
+  ('tzdata\\zoneinfo\\zone1970.tab',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\zone1970.tab',
+   'DATA'),
+  ('tzdata\\zoneinfo\\zonenow.tab',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zoneinfo\\zonenow.tab',
+   'DATA'),
+  ('tzdata\\zones',
+   'D:\\Projectt\\Dota Analyzer\\.venv\\Lib\\site-packages\\tzdata\\zones',
+   'DATA'),
+  ('unicodedata.pyd',
+   'C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python315\\DLLs\\unicodedata.pyd',
+   'EXTENSION')],)

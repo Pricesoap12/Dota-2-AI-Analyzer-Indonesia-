@@ -1,0 +1,63 @@
+('D:\\Projectt\\Dota '
+ 'Analyzer\\build\\pyinstaller-work\\parse_replay\\parse_replay.pkg',
+ {'BINARY': True,
+  'DATA': True,
+  'EXECUTABLE': True,
+  'EXTENSION': True,
+  'PYMODULE': True,
+  'PYSOURCE': True,
+  'PYZ': False,
+  'SPLASH': True,
+  'SYMLINK': False},
+ [('pyi-contents-directory _internal', '', 'OPTION'),
+  ('PYZ-00.pyz',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\build\\pyinstaller-work\\parse_replay\\PYZ-00.pyz',
+   'PYZ'),
+  ('struct',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\build\\pyinstaller-work\\parse_replay\\localpycs\\struct.pyc',
+   'PYMODULE'),
+  ('pyimod01_archive',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\build\\pyinstaller-work\\parse_replay\\localpycs\\pyimod01_archive.pyc',
+   'PYMODULE'),
+  ('pyimod02_importers',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\build\\pyinstaller-work\\parse_replay\\localpycs\\pyimod02_importers.pyc',
+   'PYMODULE'),
+  ('pyimod03_ctypes',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\build\\pyinstaller-work\\parse_replay\\localpycs\\pyimod03_ctypes.pyc',
+   'PYMODULE'),
+  ('pyimod04_pywin32',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\build\\pyinstaller-work\\parse_replay\\localpycs\\pyimod04_pywin32.pyc',
+   'PYMODULE'),
+  ('pyiboot01_bootstrap',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\PyInstaller\\loader\\pyiboot01_bootstrap.py',
+   'PYSOURCE'),
+  ('pyi_rth_inspect',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_inspect.py',
+   'PYSOURCE'),
+  ('pyi_rth_pkgutil',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_pkgutil.py',
+   'PYSOURCE'),
+  ('pyi_rth_multiprocessing',
+   'D:\\Projectt\\Dota '
+   'Analyzer\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_multiprocessing.py',
+   'PYSOURCE'),
+  ('parse_replay',
+   'D:\\Projectt\\Dota Analyzer\\python\\parse_replay.py',
+   'PYSOURCE')],
+ 'python315.dll',
+ True,
+ False,
+ False,
+ [],
+ None,
+ None,
+ None)
